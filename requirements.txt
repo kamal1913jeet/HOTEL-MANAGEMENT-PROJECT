@@ -1,0 +1,46 @@
+Here is the correct requirements.txt file for your Hotel Aroma Booking System (Tkinter + MySQL + Pandas project) based on the code you shared earlier.
+
+Your project uses:
+
+Tkinter (built-in Python library)
+PyMySQL
+pandas
+Pillow
+qrcode
+
+Important note about Tkinter
+
+Do NOT add:
+
+tkinter
+
+because:
+
+Tkinter comes pre-installed with Python
+
+Adding it causes installation errors on other systems.
+
+==================================================================
+Also create this file ,
+
+Create:
+
+database_setup.sql
+
+Example content:
+
+CREATE DATABASE hotel_aroma;
+
+USE hotel_aroma;
+
+CREATE TABLE bookings (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    name VARCHAR(100),
+    phone VARCHAR(20),
+    city VARCHAR(50),
+    booking_type VARCHAR(20),
+    booking_number INT,
+    amount INT,
+    booking_date DATE,
+    booking_time TIME
+);
